@@ -15,7 +15,8 @@ TBD: Mention any open source project content you intend to use with the project,
 
 # Previously Discussed Content
 
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+The content covered in previous assignments (aesdchar device driver), LDD3 book will be used in the project.
+The build infrastructure similar to the `base_external` will be deployed as well.
 
 # New Content
 
