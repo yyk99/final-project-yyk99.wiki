@@ -33,7 +33,8 @@ graph TD
 - Temperature sensor
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
+3rd party open source libarray will be used to handle GPIO (most likely _libgpiod_)
 
 # Previously Discussed Content
 
