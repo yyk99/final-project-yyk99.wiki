@@ -20,11 +20,11 @@ The build infrastructure similar to the `base_external` will be deployed as well
 
 # New Content
 
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+The interaction with real (bare) hardware was not covered previously and this will be new content in the project.
 
 # Shared Material
 
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+No previous previous/shared materials are planned to use
 
 # Source Code Organization
 
@@ -33,6 +33,6 @@ TBD: Detail any portion of the project leveraged from other coursework or using 
 
 ## Team project members:
 
-yyk99 A product owner
-yyk99 A developer
-yyk99 A developer 
+* yyk99 A product owner
+* yyk99 A developer
+* yyk99 A developer 
