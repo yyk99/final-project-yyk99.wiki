@@ -27,16 +27,8 @@ TBD: Detail any portion of the project leveraged from other coursework or using 
 
 # Source Code Organization
 
-TBD: Modify the content below:
-
-*Buildroot* will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+- *Buildroot* will be hosted at [TBD]
+- the termosos source code will be hosted in in a repository at GitHub (...)
 
 ## Team project members:
 
