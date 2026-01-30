@@ -10,9 +10,8 @@ IN-PROGRESS / :heavy_plus_sign: In Progress (Issue have up to date DoD, should c
 BLOCKED / :red_circle:  Blocked (Issue should include DoD and contain link to blocker)
 
 ## Project Backlog
-| Target Milestone | Status             | Owner            | Issue Link       |                                                                    
-| ---------------- | -------------      | ---------------- | ---------------- |                                                                    
-| Sprint 1     | IN-PROGRESS   | yyk99              | [Buildroot Environment Setup](https://github.com/yyk99/final-project-yyk99/issues/2) |                                                                                                                                      
-| Sprint 1     | BLOCKED       | yyk99              | [Package libgpiod Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |                                                                                                                                        
-| Sprint 1     | BLOCKED                | yyk99              | [UDP server initial implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |                                                                                                                    
-
+| Target Milestone | Status    | Owner            | Issue Link       |                                                                    
+| ---------------- | -------------| ---------------- | ---------------- |                                                                    
+| Sprint 1     | IN-PROGRESS   | yyk99 | [Buildroot Environment Setup](https://github.com/yyk99/final-project-yyk99/issues/2) |                                                                                                                                      
+| Sprint 1     | X | yyk99 | [Package libgpiod Addition](https://github.com/yyk99/final-project-yyk99/issues/3) |                                                                                                                                        
+| Sprint 1     | X | yyk99 | [UDP server initial implementation](https://github.com/yyk99/final-project-yyk99/issues/4) |                                                                                                                    
