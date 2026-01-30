@@ -4,12 +4,14 @@ The project is to develop a device driver for an external temperature sensor. Th
 
 ```mermaid
 graph TD
-    Host[Host System]
-    Driver1[Driver 1]
-    Driver2[Driver 2]
+    Daemon[UDP daemon]
+    Host[Host System Raspberry Pi 3+]
+    Driver1[eth0]
+    Driver2[TERMOSOS Driver]
     Device1{{Network}}
     Device2[Sensor]
     
+    Daemon --> Host
     Host --> Driver1
     Host --> Driver2
     Driver1 --> Device1
