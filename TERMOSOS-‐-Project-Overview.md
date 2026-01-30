@@ -2,6 +2,26 @@
 
 The project is to develop a device driver for an external temperature sensor. The current working name is _termosos_
 
+```mermaid
+graph TD
+    Host[Host System]
+    Driver1[Driver 1]
+    Driver2[Driver 2]
+    Device1{{Network}}
+    Device2[Sensor]
+    
+    Host --> Driver1
+    Host --> Driver2
+    Driver1 --> Device1
+    Driver2 --> Device2
+    
+    style Host fill:#4a90e2,stroke:#333,stroke-width:2px,color:#fff
+    style Driver1 fill:#50c878,stroke:#333,stroke-width:2px,color:#fff
+    style Driver2 fill:#50c878,stroke:#333,stroke-width:2px,color:#fff
+    style Device1 fill:#f4a460,stroke:#333,stroke-width:2px,color:#fff
+    style Device2 fill:#f4a460,stroke:#333,stroke-width:2px,color:#fff
+```
+
 # Target Build System
 *buildroot* will be used
 
