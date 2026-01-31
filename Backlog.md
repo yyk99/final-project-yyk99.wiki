@@ -10,6 +10,10 @@ IN-PROGRESS / :heavy_plus_sign: In Progress (Issue have up to date DoD, should c
 BLOCKED / :red_circle:  Blocked (Issue should include DoD and contain link to blocker)
 
 ## Project Backlog
+
+Detailed view is [here](https://github.com/users/yyk99/projects/2)
+
+The current snapshot:
 | Target Milestone | Status    | Owner            | Issue Link       |                                                                    
 | ---------------- | -------------| ---------------- | ---------------- |                                                                    
 | Sprint 1     | IN-PROGRESS   | yyk99 | [Buildroot Environment Setup](https://github.com/yyk99/final-project-yyk99/issues/2) |                                                                                                                                      
