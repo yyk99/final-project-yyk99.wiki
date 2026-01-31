@@ -34,7 +34,7 @@ graph TD
 
 # Open Source Projects Used
 
-3rd party open source libarray will be used to handle GPIO (most likely _libgpiod_)
+3rd party open source library will be used to handle GPIO (most likely _libgpiod_)
 
 # Previously Discussed Content
 
