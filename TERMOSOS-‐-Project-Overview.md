@@ -44,10 +44,11 @@ The build infrastructure similar to the `base_external` will be deployed as well
 # New Content
 
 The interaction with real (bare) hardware was not covered previously and this will be new content in the project.
+UDP connection-less model will be used in contrast to TCP connections discussed in the previous courses.
 
 # Shared Material
 
-No previous/shared materials are planned to use
+No previous/shared materials are planned to use [?]
 
 # Source Code Organization
 
