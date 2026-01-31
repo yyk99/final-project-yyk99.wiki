@@ -47,12 +47,12 @@ The interaction with real (bare) hardware was not covered previously and this wi
 
 # Shared Material
 
-No previous previous/shared materials are planned to use
+No previous/shared materials are planned to use
 
 # Source Code Organization
 
 - *Buildroot* will be hosted at [TBD]
-- the termosos source code will be hosted in in a repository at GitHub (...)
+- the termosos source code will be hosted in the [repository](https://github.com/yyk99/final-project-yyk99)
 
 ## Team project members:
 
