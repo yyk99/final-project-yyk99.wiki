@@ -20,7 +20,7 @@ The current snapshot:
 | Sprint 1     | X | yyk99 | [Package libgpiod Addition](https://github.com/yyk99/final-project-yyk99/issues/3) |                                                                                                                                        
 | Sprint 1     | X | yyk99 | [UDP server initial implementation](https://github.com/yyk99/final-project-yyk99/issues/4) |                                                                                                                    
 
-At the end of the Sprint 1
+At the end of Sprint 1
 | Target Milestone | Status    | Owner            | Issue Link       |
 | ---------------- | -------------| ---------------- | ---------------- |
 | Sprint 1     | Done   | yyk99 | [Buildroot Environment Setup](https://github.com/yyk99/final-project-yyk99/issues/2) |
