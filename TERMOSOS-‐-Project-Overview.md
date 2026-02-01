@@ -31,6 +31,7 @@ graph TD
 
 - Raspberry Pi 3 B+
 - Temperature sensor
+- USB-to-serial adapter
 
 # Open Source Projects Used
 
