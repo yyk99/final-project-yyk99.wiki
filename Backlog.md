@@ -19,3 +19,12 @@ The current snapshot:
 | Sprint 1     | IN-PROGRESS   | yyk99 | [Buildroot Environment Setup](https://github.com/yyk99/final-project-yyk99/issues/2) |                                                                                                                                      
 | Sprint 1     | X | yyk99 | [Package libgpiod Addition](https://github.com/yyk99/final-project-yyk99/issues/3) |                                                                                                                                        
 | Sprint 1     | X | yyk99 | [UDP server initial implementation](https://github.com/yyk99/final-project-yyk99/issues/4) |                                                                                                                    
+
+At the end of the Sprint 1
+| Target Milestone | Status    | Owner            | Issue Link       |
+| ---------------- | -------------| ---------------- | ---------------- |
+| Sprint 1     | Done   | yyk99 | [Buildroot Environment Setup](https://github.com/yyk99/final-project-yyk99/issues/2) |
+| Sprint 1     | Done   | yyk99 | [Initial implementation of the UDP server](https://github.com/yyk99/final-project-yyk99/issues/4) |
+| Sprint 1     | In Progress   | yyk99 | [Add a simple NTP implementation](https://github.com/yyk99/final-project-yyk99/issues/8) |
+| Sprint 2     | Todo   |  | [Add libgpiod package](https://github.com/yyk99/final-project-yyk99/issues/3) |
+| Sprint 2     | Todo   |  | [Add kernel driver (prototype)](https://github.com/yyk99/final-project-yyk99/issues/5) |
