@@ -29,9 +29,9 @@ graph TD
 
 # Hardware Platform
 
-- Raspberry Pi 3 B+
-- Temperature sensor
-- USB-to-serial adapter
+- Raspberry Pi 3 A+ / B / b+ board
+- Temperature sensor (DHT11 like)
+- USB to TTL Serial 3.3V Adapter Cable
 
 # Open Source Projects Used
 
