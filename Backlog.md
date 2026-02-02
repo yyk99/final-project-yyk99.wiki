@@ -23,8 +23,8 @@ The current snapshot:
 At the end of Sprint 1
 | Target Milestone | Status    | Owner            | Issue Link       |
 | ---------------- | -------------| ---------------- | ---------------- |
-| Sprint 1     | Done   | yyk99 | [Buildroot Environment Setup](https://github.com/yyk99/final-project-yyk99/issues/2) |
-| Sprint 1     | Done   | yyk99 | [Initial implementation of the UDP server](https://github.com/yyk99/final-project-yyk99/issues/4) |
-| Sprint 1     | In Progress   | yyk99 | [Add a simple NTP implementation](https://github.com/yyk99/final-project-yyk99/issues/8) |
-| Sprint 2     | Todo   |  | [Add libgpiod package](https://github.com/yyk99/final-project-yyk99/issues/3) |
-| Sprint 2     | Todo   |  | [Add kernel driver (prototype)](https://github.com/yyk99/final-project-yyk99/issues/5) |
+| Sprint 1     | DONE   | yyk99 | [Buildroot Environment Setup](https://github.com/yyk99/final-project-yyk99/issues/2) |
+| Sprint 1     | DONE   | yyk99 | [Initial implementation of the UDP server](https://github.com/yyk99/final-project-yyk99/issues/4) |
+| Sprint 1     | DONE   | yyk99 | [Add a simple NTP implementation](https://github.com/yyk99/final-project-yyk99/issues/8) |
+| Sprint 2     | X   |  | [Add libgpiod package](https://github.com/yyk99/final-project-yyk99/issues/3) |
+| Sprint 2     | X   |  | [Add kernel driver (prototype)](https://github.com/yyk99/final-project-yyk99/issues/5) |
