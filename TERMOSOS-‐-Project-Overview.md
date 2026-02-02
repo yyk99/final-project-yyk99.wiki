@@ -32,6 +32,7 @@ graph TD
 - Raspberry Pi 3 A+ / B / b+ board
 - Temperature sensor (DHT11 like)
 - USB to TTL Serial 3.3V Adapter Cable
+- USB Ethernet adapter. It is optional, but simplifies the network setup in case of Raspberry Pi 3 A+ board.
 
 # Open Source Projects Used
 
