@@ -28,3 +28,5 @@ At the end of Sprint 1
 | Sprint 1     | DONE   | yyk99 | [Add a simple NTP implementation](https://github.com/yyk99/final-project-yyk99/issues/8) |
 | Sprint 2     | X   |  | [Add libgpiod package](https://github.com/yyk99/final-project-yyk99/issues/3) |
 | Sprint 2     | X   |  | [Add kernel driver (prototype)](https://github.com/yyk99/final-project-yyk99/issues/5) |
+
+At the end of Sprint 2
