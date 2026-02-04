@@ -36,7 +36,8 @@ graph TD
 
 # Open Source Projects Used
 
-3rd party open source library will be used to handle GPIO (most likely _libgpiod_)
+- 3rd party open source library will be used to handle GPIO (most likely _libbcm2835_)
+- examples from Raspberry Pi IoT In C, 3rd Edition by Harry Fairhead
 
 # Previously Discussed Content
 
