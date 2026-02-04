@@ -30,3 +30,15 @@ At the end of Sprint 1
 | Sprint 2     | X   |  | [Add kernel driver (prototype)](https://github.com/yyk99/final-project-yyk99/issues/5) |
 
 At the end of Sprint 2
+| Target Milestone | Status    | Owner            | Issue Link       |
+| ---------------- | -------------| ---------------- | ---------------- |
+| Sprint 1     | DONE   | yyk99 | [Buildroot Environment Setup](https://github.com/yyk99/final-project-yyk99/issues/2) |
+| Sprint 1     | DONE   | yyk99 | [Initial implementation of the UDP server](https://github.com/yyk99/final-project-yyk99/issues/4) |
+| Sprint 1     | DONE   | yyk99 | [Add a simple NTP implementation](https://github.com/yyk99/final-project-yyk99/issues/8) |
+| Sprint 1     | DONE   | yyk99 | [Add startup script (e.g. S99UPDserver)](https://github.com/yyk99/final-project-yyk99/issues/10) |
+| Sprint 2     | DONE   | yyk99 | [Update udpserver implementation](https://github.com/yyk99/final-project-yyk99/issues/13) |
+| Sprint 2     | DONE   | yyk99 | [Add a user space GPIO library package](https://github.com/yyk99/final-project-yyk99/issues/3) |
+| Sprint 2     | DONE   | yyk99 | [Add kernel driver (prototype)](https://github.com/yyk99/final-project-yyk99/issues/5) |
+| Sprint 3     | X   |  | [Finalize implementation of the driver](https://github.com/yyk99/final-project-yyk99/issues/15) |
+| Sprint 3     | X   |  | [Revise udpserver documentation](https://github.com/yyk99/final-project-yyk99/issues/16) |
+| Sprint 3     | X   |  | [Revise driver documentation](https://github.com/yyk99/final-project-yyk99/issues/17) |
