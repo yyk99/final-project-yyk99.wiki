@@ -46,15 +46,15 @@ At the end of Sprint 2
 At the end of Sprint 3
 | Target Milestone | Status    | Owner            | Issue Link       |
 | ---------------- | -------------| ---------------- | ---------------- |
-| Sprint 1     | Done   | yyk99 | [Buildroot Environment Setup](https://github.com/yyk99/final-project-yyk99/issues/2) |
-| Sprint 1     | Done   | yyk99 | [Initial implementation of the UDP server](https://github.com/yyk99/final-project-yyk99/issues/4) |
-| Sprint 1     | Done   | yyk99 | [Add a simple NTP implementation](https://github.com/yyk99/final-project-yyk99/issues/8) |
-| Sprint 1     | Done   | yyk99 | [Add startup script (e.g. S99UPDserver)](https://github.com/yyk99/final-project-yyk99/issues/10) |
-| Sprint 2     | Done   | yyk99 | [Update udpserver implementation](https://github.com/yyk99/final-project-yyk99/issues/13) |
-| Sprint 2     | Done   | yyk99 | [Add a user space GPIO library package](https://github.com/yyk99/final-project-yyk99/issues/3) |
-| Sprint 2     | Done   | yyk99 | [Add kernel driver (prototype)](https://github.com/yyk99/final-project-yyk99/issues/5) |
-| Sprint 3     | Done   | yyk99 | [Finalize implementation of the driver](https://github.com/yyk99/final-project-yyk99/issues/15) |
-| Sprint 3     | Done   | yyk99 | [Revise udpserver documentation](https://github.com/yyk99/final-project-yyk99/issues/16) |
-| Sprint 3     | Done   | yyk99 | [Revise driver documentation](https://github.com/yyk99/final-project-yyk99/issues/17) |
-| Sprint 3     | Done   | yyk99 | [Driver must return a text string terminated with "newline"](https://github.com/yyk99/final-project-yyk99/issues/20) |
-| Sprint 3     | Done   | yyk99 | [Finalize udpserver implementation](https://github.com/yyk99/final-project-yyk99/issues/22) |
+| Sprint 1     | DONE   | yyk99 | [Buildroot Environment Setup](https://github.com/yyk99/final-project-yyk99/issues/2) |
+| Sprint 1     | DONE   | yyk99 | [Initial implementation of the UDP server](https://github.com/yyk99/final-project-yyk99/issues/4) |
+| Sprint 1     | DONE   | yyk99 | [Add a simple NTP implementation](https://github.com/yyk99/final-project-yyk99/issues/8) |
+| Sprint 1     | DONE   | yyk99 | [Add startup script (e.g. S99UPDserver)](https://github.com/yyk99/final-project-yyk99/issues/10) |
+| Sprint 2     | DONE   | yyk99 | [Update udpserver implementation](https://github.com/yyk99/final-project-yyk99/issues/13) |
+| Sprint 2     | DONE   | yyk99 | [Add a user space GPIO library package](https://github.com/yyk99/final-project-yyk99/issues/3) |
+| Sprint 2     | DONE   | yyk99 | [Add kernel driver (prototype)](https://github.com/yyk99/final-project-yyk99/issues/5) |
+| Sprint 3     | DONE   | yyk99 | [Finalize implementation of the driver](https://github.com/yyk99/final-project-yyk99/issues/15) |
+| Sprint 3     | DONE   | yyk99 | [Revise udpserver documentation](https://github.com/yyk99/final-project-yyk99/issues/16) |
+| Sprint 3     | DONE   | yyk99 | [Revise driver documentation](https://github.com/yyk99/final-project-yyk99/issues/17) |
+| Sprint 3     | DONE   | yyk99 | [Driver must return a text string terminated with "newline"](https://github.com/yyk99/final-project-yyk99/issues/20) |
+| Sprint 3     | DONE   | yyk99 | [Finalize udpserver implementation](https://github.com/yyk99/final-project-yyk99/issues/22) |
