@@ -3,7 +3,9 @@
 This page provide's an overview of my contribution to the AESD Final Project TERMOSOS
 
 # Video Outline
-See <TODO: insert link to video>
+The video is presented in two parts
+[TERMOSOS Final Project Part 1 of 2](https://youtu.be/Q-azHdLOnhY)
+[TERMOSOS Final Project Part 2 of 2](https://youtu.be/nSOLgBgFWgE)
 
 The video demonstrates:
 * Setup of the hardware setup on the target system
@@ -11,13 +13,9 @@ The video demonstrates:
 * Interaction with the embedded system/software
 
 ## Challenges
-My most difficult challenge when implementing this project were:
-* Challenge 1
-* Challenge 2
-* ...
+Interacting with real hardware was the most challenging part of the project
 
 ## Lessons Learned
-The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
+
+* buildroot setup
+* hardware interaction
