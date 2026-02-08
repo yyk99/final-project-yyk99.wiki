@@ -4,8 +4,8 @@ This page provide's an overview of my contribution to the AESD Final Project TER
 
 # Video Outline
 The video is presented in two parts
-[TERMOSOS Final Project Part 1 of 2](https://youtu.be/Q-azHdLOnhY)
-[TERMOSOS Final Project Part 2 of 2](https://youtu.be/nSOLgBgFWgE)
+* [TERMOSOS Final Project Part 1 of 2](https://youtu.be/Q-azHdLOnhY)
+* [TERMOSOS Final Project Part 2 of 2](https://youtu.be/nSOLgBgFWgE)
 
 The video demonstrates:
 * Setup of the hardware setup on the target system
