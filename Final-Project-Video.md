@@ -8,7 +8,7 @@ The video is presented in two parts
 * [TERMOSOS Final Project Part 2 of 2](https://youtu.be/nSOLgBgFWgE)
 
 The video demonstrates:
-* Setup of the hardware setup on the target system
+* Setup of the hardware on the target system
 * Booting the target (embedded) software process
 * Interaction with the embedded system/software
 
