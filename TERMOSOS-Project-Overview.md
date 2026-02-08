@@ -62,4 +62,8 @@ No previous/shared materials are planned to use [?]
 
 * yyk99 A product owner
 * yyk99 A developer
-* yyk99 A developer 
+* yyk99 A developer
+
+## Video demo
+
+The project DEMO video is available [here](https://github.com/yyk99/final-project-yyk99/wiki/Final-Project-Video) 
