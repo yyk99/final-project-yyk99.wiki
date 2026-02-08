@@ -1,6 +1,6 @@
 # Overview
 
-This page provide's an overview of my contribution to the AESD Final Project TERMOSOS
+This page provides an overview of my contribution to the AESD Final Project TERMOSOS
 
 # Video Outline
 The video is presented in two parts
